@@ -1,0 +1,5 @@
+# 検索のボットも、AIの検索・学習のボットも、すべて許可
+User-agent: *
+Allow: /
+
+Sitemap: https://softball-score.github.io/sitemap.xml
