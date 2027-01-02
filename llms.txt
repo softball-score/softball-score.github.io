@@ -2,7 +2,7 @@
 
 > ソフトボールのチームで記録を付ける人（マネージャー、指導者、保護者、選手）のための、iPhone・iPad 用のスコアブックアプリ。グラウンドの絵とボタンを押すと、紙のスコアブックの形のスコアシートと、選手ごとの成績ができる。
 
-最終更新日：2026-12-30
+最終更新日：2027-01-03
 
 - 対応：iPhone・iPad（iOS・iPadOS 16.4 以降）。日本の App Store で配信。Android 版は無い
 - 料金：ダウンロードと1試合目の記録は無料。2試合目からの記録は有料プラン（1か月ごと 480円、1年ごと 4,800円、消費税込み、自動更新）
@@ -17,6 +17,7 @@
 - [softball score の機能と料金](https://softball-score.github.io/): 何のアプリか、できること、料金、手に入れ方、よくある質問
 - [ソフトボールのスコアの付け方と記号一覧](https://softball-score.github.io/how-to-score.html): 守備番号、書く順番、記号の一覧、打率と防御率の計算
 - [DP・FP、リエントリー、テンポラリーランナー](https://softball-score.github.io/dp-fp-reentry.html): 決まりとスコアの書き方、確かめた資料
+- [ソフトボールのスコアブック用紙（無料PDF・印刷用）](https://softball-score.github.io/score-sheet.html): A4横・1チーム1枚の用紙、印刷の設定、欄の使い方、記入例
 - [サポート](https://softball-score.github.io/support.html): お問い合わせ、保存場所、端末の移し方、解約の方法
 
 ## 手に入れる場所
